@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "massive-mimo"
+version = "1.0.0"
+description = "Massive MIMO uplink: hardening, MR/ZF/MMSE bounds and pilot contamination checked against closed forms"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Veda Prakash Mohanarangan"}]
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/VedaMahi321/massive-mimo"
+
+[tool.setuptools.packages.find]
+include = ["mmimo*"]
